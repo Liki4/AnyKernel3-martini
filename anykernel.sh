@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # begin properties
 properties() { '
-kernel.string=PixelOS martini sixteen KernelSU-Next patched kernel by Liki4
+kernel.string=PixelOS A16 martini patched kernel by Liki4
 do.devicecheck=0
 do.modules=0
 do.systemless=1
